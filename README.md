@@ -1,16 +1,17 @@
-## Hi there 👋
+# Salut! Sunt Iosif Voicu
+Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvoltarea software și algoritmică
+## Tehnologii și limbaje
+4
+* **Limbaje:** C, C++, Python, SQL
+* **Tehnologii:** Git, GitHub, Code::Blocks, VS Code, Linux
+* **Concepte:** Structuri de date și algoritmi, Programare orientată pe obiecte
+## Educație
+* **2025 – Prezent:** Studii de Licență în Informatică, **UPG Ploiești**
+* **2021 – 2025:** Colegiul Național Ion Luca Caragiale – Profil Matematică-Informatică
+## Proiecte Principale
+1. **Ghid Turistic (https://github.com/Iosif-Voicu/Ghid-Turistic.git)** –
+Aplicație desktop interactivă care oferă o experiență de explorare geografică și turistică a României prin hărți asamblate dinamic, efecte de cameră (cinematic zoom) și filtrare inteligentă a datelor.
 
-<!--
-**Iosif-Voicu/Iosif-Voicu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+* **e-mail:** voicuiosif68@gmail.com
+* **LinkedIn:** [linkedin.com/in/iosif-voicu-7616443b1](https://www.linkedin.com/in/iosif-voicu-7616443b1/)
