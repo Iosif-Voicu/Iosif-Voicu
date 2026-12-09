@@ -8,7 +8,7 @@ Student în anul II la **UPG / Specializarea Informatică**, pasionat de dezvolt
 * **2025 – Prezent:** Studii de Licență în Informatică, **UPG Ploiești**
 * **2021 – 2025:** Colegiul Național Ion Luca Caragiale – Profil Matematică-Informatică
 ## Proiecte Principale
-1. **Ghid Turistic (https://github.com/Iosif-Voicu/Ghid-Turistic.git)** –
+1. **[Ghid Turistic](https://github.com/Iosif-Voicu/Ghid-Turistic.git)** –
 Aplicație desktop interactivă care oferă o experiență de explorare geografică și turistică a României prin hărți asamblate dinamic, efecte de cameră (cinematic zoom) și filtrare inteligentă a datelor.
 
 ## Contact
